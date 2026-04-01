@@ -1,0 +1,5 @@
+{
+  "name": "StoryTime",
+  "description": "A collaborative real-time story listening and creation app integrated with Spotify.",
+  "requestFramePermissions": []
+}
